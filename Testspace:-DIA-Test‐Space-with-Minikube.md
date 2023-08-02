@@ -35,6 +35,14 @@ cd diadata
 
 Now that you have the local cluster running, you are ready to start.
 
+5. import the test data from the diadata snapshot service:
+This requires the default structure to be empty and created inside the postgres server. The script will automatically download the snapshot, install it and remove the downloaded snapshot again.
+
+```shell
+./testenv.sh snapshot
+```
+
+
 ## Other useful commands
 
 To stop the cluster:
